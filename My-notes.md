@@ -18,5 +18,14 @@ C++20 features :
 <Future notes>
 
 
+`
+std::unordered_map<std::string, std::int> mymap;
+mymap["One"] = 1;
+mymap["Two"] = 2;
+
+auto iter = mmymap.end();
+`
+
+
 # Useful links 
 
